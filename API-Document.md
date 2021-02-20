@@ -1,1 +1,1 @@
-[새 탭에서 열기](https://fessport-server.com/api-docs/){:target="_blank"}
+[Swagger API Document https://fessport-server.com/api-docs/](https://fessport-server.com/api-docs/)
