@@ -1,1 +1,1 @@
-<a href="https://fessport-server.com/api-docs/">hi<a/>
+<a href="https://fessport-server.com/api-docs/" target="_blank">hi<a/>
